@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T15:19:08.421Z",
+  "lastUpdated": "2026-12-06T15:22:18.726Z",
   "totalItems": 24,
   "sources": [
     "INCIBE",
@@ -10,6 +10,34 @@
     "WeLiveSecurity (ESET)"
   ],
   "items": [
+    {
+      "id": "the-hacker-news-1796494350000-openaiandanthropicco",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased...",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "category": "cybersecurity",
+      "categoryLabel": "Ciberseguridad",
+      "pubDate": "2026-12-05T18:12:30.000Z",
+      "timestamp": 1796494350000,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "badge": "Breaking"
+    },
+    {
+      "id": "the-hacker-news-1796491733000-fbiwarnshackersareus",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI)...",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "category": "vulnerability",
+      "categoryLabel": "Vulnerabilidades",
+      "pubDate": "2026-12-05T17:28:53.000Z",
+      "timestamp": 1796491733000,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "badge": "CVE / Patch"
+    },
     {
       "id": "the-hacker-news-1796469421000-googlechrometodistru",
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -249,20 +277,6 @@
       "badge": "Breaking"
     },
     {
-      "id": "the-hacker-news-1796382107000-artexwastakendownbut",
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned...",
-      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "category": "vulnerability",
-      "categoryLabel": "Vulnerabilidades",
-      "pubDate": "2026-12-04T11:01:47.000Z",
-      "timestamp": 1796382107000,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "badge": "CVE / Patch"
-    },
-    {
       "id": "incibe-1796379865000-710115",
       "title": "Un nuevo aviso de SCI",
       "summary": "Un nuevo aviso de SCI Desbordamiento de búfer en productos de B&R Fecha04/12/2026 Importancia5 - Crítica Recursos Afectados mapp View: versiones anteriores a 6.8.2 (solo el componente de ingeniería de B&R Automation...",
@@ -289,20 +303,6 @@
       "timestamp": 1796379803000,
       "author": "INCIBE",
       "badge": "Redes"
-    },
-    {
-      "id": "the-hacker-news-1796369218000-newunpatchedzimbrafl",
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on...",
-      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "category": "vulnerability",
-      "categoryLabel": "Vulnerabilidades",
-      "pubDate": "2026-12-04T07:26:58.000Z",
-      "timestamp": 1796369218000,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "badge": "CVE / Patch"
     },
     {
       "id": "cisco-blogs-1796324438000-howglobalorganizatio",
