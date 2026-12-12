@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T22:59:02.832Z",
+  "lastUpdated": "2026-12-12T21:43:54.942Z",
   "totalItems": 24,
   "sources": [
     "INCIBE",
@@ -10,6 +10,90 @@
     "WeLiveSecurity (ESET)"
   ],
   "items": [
+    {
+      "id": "the-hacker-news-1797076115000-ledgerurgesaffectedu",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger...",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "category": "cybersecurity",
+      "categoryLabel": "Ciberseguridad",
+      "pubDate": "2026-12-12T11:48:35.000Z",
+      "timestamp": 1797076115000,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "badge": "Breaking"
+    },
+    {
+      "id": "the-hacker-news-1797072807000-hashicorpconfirmshcp",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted...",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "category": "cybersecurity",
+      "categoryLabel": "Ciberseguridad",
+      "pubDate": "2026-12-12T10:53:27.000Z",
+      "timestamp": 1797072807000,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "badge": "Breaking"
+    },
+    {
+      "id": "the-hacker-news-1797070206000-nemesiishackersusear",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one...",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "category": "vulnerability",
+      "categoryLabel": "Vulnerabilidades",
+      "pubDate": "2026-12-12T10:10:06.000Z",
+      "timestamp": 1797070206000,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "badge": "CVE / Patch"
+    },
+    {
+      "id": "the-hacker-news-1797068668000-microsoftdetailsshad",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft...",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "category": "vulnerability",
+      "categoryLabel": "Vulnerabilidades",
+      "pubDate": "2026-12-12T09:44:28.000Z",
+      "timestamp": 1797068668000,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "badge": "CVE / Patch"
+    },
+    {
+      "id": "incibe-1797045601000-717465",
+      "title": "Boletín de vulnerabilidades",
+      "summary": "Boletín de vulnerabilidades Vulnerabilidades con productos recientemente documentados: No hay vulnerabilidades nuevas para los productos a los que está suscrito. Otras vulnerabilidades de los productos a los que usted...",
+      "url": "https://www.incibe.es/node/717465",
+      "source": "INCIBE",
+      "sourceUrl": "https://www.incibe.es",
+      "category": "vulnerability",
+      "categoryLabel": "Vulnerabilidades",
+      "pubDate": "2026-12-12T03:20:01.000Z",
+      "timestamp": 1797045601000,
+      "author": "INCIBE",
+      "badge": "CVE / Patch"
+    },
+    {
+      "id": "incibe-1797031201000-717294",
+      "title": "Boletín de vulnerabilidades",
+      "summary": "Boletín de vulnerabilidades Vulnerabilidades con productos recientemente documentados: No hay vulnerabilidades nuevas para los productos a los que está suscrito. Otras vulnerabilidades de los productos a los que usted...",
+      "url": "https://www.incibe.es/node/717294",
+      "source": "INCIBE",
+      "sourceUrl": "https://www.incibe.es",
+      "category": "vulnerability",
+      "categoryLabel": "Vulnerabilidades",
+      "pubDate": "2026-12-11T23:20:01.000Z",
+      "timestamp": 1797031201000,
+      "author": "INCIBE",
+      "badge": "CVE / Patch"
+    },
     {
       "id": "cisco-blogs-1797023656000-introducingpiiscanne",
       "title": "Introducing PII Scanner: Detecting More Useful Identifiers at a Fraction of the Cost",
@@ -221,62 +305,6 @@
       "badge": "Breaking"
     },
     {
-      "id": "the-hacker-news-1796973597000-thaioppositionleader",
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published...",
-      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "category": "threat-intel",
-      "categoryLabel": "Threat Intel",
-      "pubDate": "2026-12-11T07:19:57.000Z",
-      "timestamp": 1796973597000,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "badge": "Malware"
-    },
-    {
-      "id": "the-hacker-news-1796972790000-citrixpatchessixcrit",
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product...",
-      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "category": "vulnerability",
-      "categoryLabel": "Vulnerabilidades",
-      "pubDate": "2026-12-11T07:06:30.000Z",
-      "timestamp": 1796972790000,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "badge": "CVE / Patch"
-    },
-    {
-      "id": "the-hacker-news-1796970913000-hackersusemaliciousc",
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls...",
-      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "category": "cybersecurity",
-      "categoryLabel": "Ciberseguridad",
-      "pubDate": "2026-12-11T06:35:13.000Z",
-      "timestamp": 1796970913000,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "badge": "Breaking"
-    },
-    {
-      "id": "the-hacker-news-1796965434000-microsoftreleaseseme",
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1),...",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "category": "vulnerability",
-      "categoryLabel": "Vulnerabilidades",
-      "pubDate": "2026-12-11T05:03:54.000Z",
-      "timestamp": 1796965434000,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "badge": "CVE / Patch"
-    },
-    {
       "id": "incibe-1796954401000-716976",
       "title": "Boletín de vulnerabilidades",
       "summary": "Boletín de vulnerabilidades Vulnerabilidades con productos recientemente documentados: No hay vulnerabilidades nuevas para los productos a los que está suscrito. Otras vulnerabilidades de los productos a los que usted...",
@@ -317,34 +345,6 @@
       "timestamp": 1796940001000,
       "author": "INCIBE",
       "badge": "CVE / Patch"
-    },
-    {
-      "id": "cisco-blogs-1796929201000-howglobalorganizatio",
-      "title": "How global organizations are using Cisco to keep organization securely up and running",
-      "summary": "Most of us only notice the systems we depend on when they stop working. Think about the last time a card reader declined your payment at checkout, or the loading wheel that kept spinning right before a costumer call.",
-      "url": "https://blogs.cisco.com/insidervoices/how-global-organizations-are-using-cisco-to-keep-their-business-running",
-      "source": "Cisco Blogs",
-      "sourceUrl": "https://blogs.cisco.com",
-      "category": "networking",
-      "categoryLabel": "Redes & Protocolos",
-      "pubDate": "2026-12-10T19:00:01.000Z",
-      "timestamp": 1796929201000,
-      "author": "Preston Ritter",
-      "badge": "Networking"
-    },
-    {
-      "id": "cisco-blogs-1796925950000-fromarewereadytohere",
-      "title": "From “Are We Ready?” to “Here’s Our Plan”: Quantum Readiness Roadmap with Cisco IQ",
-      "summary": "The NSA's December 2, 2026 advisory turned PQC migration into an immediate operational necessity. Find out how Cisco & Cisco IQ helps you maintain your security posture through the most significant cryptographic...",
-      "url": "https://blogs.cisco.com/customerexperience/from-are-we-ready-to-heres-our-plan-quantum-readiness-roadmap-with-cisco-iq",
-      "source": "Cisco Blogs",
-      "sourceUrl": "https://blogs.cisco.com",
-      "category": "advisory",
-      "categoryLabel": "Aviso Oficial",
-      "pubDate": "2026-12-10T18:05:50.000Z",
-      "timestamp": 1796925950000,
-      "author": "Vikas Butaney",
-      "badge": "Alerta"
     }
   ]
 }
