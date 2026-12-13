@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:43:54.942Z",
+  "lastUpdated": "2026-12-13T21:00:36.328Z",
   "totalItems": 24,
   "sources": [
     "INCIBE",
@@ -10,6 +10,20 @@
     "WeLiveSecurity (ESET)"
   ],
   "items": [
+    {
+      "id": "the-hacker-news-1797142483000-chinalinkedhackersus",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing...",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "category": "threat-intel",
+      "categoryLabel": "Threat Intel",
+      "pubDate": "2026-12-13T06:14:43.000Z",
+      "timestamp": 1797142483000,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "badge": "Malware"
+    },
     {
       "id": "the-hacker-news-1797076115000-ledgerurgesaffectedu",
       "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
@@ -289,20 +303,6 @@
       "timestamp": 1796980777000,
       "author": "info@thehackernews.com (The Hacker News)",
       "badge": "CVE / Patch"
-    },
-    {
-      "id": "the-hacker-news-1796976801000-gitlabquietlyshipped",
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of...",
-      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "category": "cybersecurity",
-      "categoryLabel": "Ciberseguridad",
-      "pubDate": "2026-12-11T08:13:21.000Z",
-      "timestamp": 1796976801000,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "badge": "Breaking"
     },
     {
       "id": "incibe-1796954401000-716976",
