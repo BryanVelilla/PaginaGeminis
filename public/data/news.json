@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T13:14:47.467Z",
+  "lastUpdated": "2026-12-27T12:47:56.551Z",
   "totalItems": 24,
   "sources": [
     "INCIBE",
@@ -10,6 +10,118 @@
     "WeLiveSecurity (ESET)"
   ],
   "items": [
+    {
+      "id": "cisco-blogs-1798300855000-12daysoflearning2026",
+      "title": "Day 6: Prompt Engineering Basics: How to Get Better Answers from Generative AI",
+      "summary": "Learn prompt engineering basics and discover how to use AI responsibly to build a personalized certification study plan.",
+      "url": "https://blogs.cisco.com/learning/12-days-of-learning-2026-day-6",
+      "source": "Cisco Blogs",
+      "sourceUrl": "https://blogs.cisco.com",
+      "category": "networking",
+      "categoryLabel": "Redes & Protocolos",
+      "pubDate": "2026-12-26T16:00:55.000Z",
+      "timestamp": 1798300855000,
+      "author": "Yasmeen Seddeek",
+      "badge": "Networking"
+    },
+    {
+      "id": "the-hacker-news-1798274864000-nexibreachexposescar",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident,...",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "category": "cybersecurity",
+      "categoryLabel": "Ciberseguridad",
+      "pubDate": "2026-12-26T08:47:44.000Z",
+      "timestamp": 1798274864000,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "badge": "Breaking"
+    },
+    {
+      "id": "the-hacker-news-1798267571000-webrtcskimmermayhave",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to...",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "category": "cybersecurity",
+      "categoryLabel": "Ciberseguridad",
+      "pubDate": "2026-12-26T06:46:11.000Z",
+      "timestamp": 1798267571000,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "badge": "Breaking"
+    },
+    {
+      "id": "the-hacker-news-1798236654000-interpolledcyberfrau",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long...",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "category": "vulnerability",
+      "categoryLabel": "Vulnerabilidades",
+      "pubDate": "2026-12-25T22:10:54.000Z",
+      "timestamp": 1798236654000,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "badge": "CVE / Patch"
+    },
+    {
+      "id": "the-hacker-news-1798223332000-attackerabusesuniver",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites....",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "category": "cybersecurity",
+      "categoryLabel": "Ciberseguridad",
+      "pubDate": "2026-12-25T18:28:52.000Z",
+      "timestamp": 1798223332000,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "badge": "Breaking"
+    },
+    {
+      "id": "the-hacker-news-1798219161000-hackersexploitcoinba",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been...",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "category": "vulnerability",
+      "categoryLabel": "Vulnerabilidades",
+      "pubDate": "2026-12-25T17:19:21.000Z",
+      "timestamp": 1798219161000,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "badge": "CVE / Patch"
+    },
+    {
+      "id": "cisco-blogs-1798214442000-12daysoflearning2026",
+      "title": "Day 5: Git for Network Engineers: Track and Share Your Configs and Scripts",
+      "summary": "Learn Git basics for network engineers: track configuration changes, manage scripts, and collaborate using version control.",
+      "url": "https://blogs.cisco.com/learning/12-days-of-learning-2026-day-5",
+      "source": "Cisco Blogs",
+      "sourceUrl": "https://blogs.cisco.com",
+      "category": "networking",
+      "categoryLabel": "Redes & Protocolos",
+      "pubDate": "2026-12-25T16:00:42.000Z",
+      "timestamp": 1798214442000,
+      "author": "Kareem Iskander",
+      "badge": "Networking"
+    },
+    {
+      "id": "the-hacker-news-1798214027000-adminerfixescritical",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL...",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com",
+      "category": "vulnerability",
+      "categoryLabel": "Vulnerabilidades",
+      "pubDate": "2026-12-25T15:53:47.000Z",
+      "timestamp": 1798214027000,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "badge": "CVE / Patch"
+    },
     {
       "id": "the-hacker-news-1798192861000-lazarusdeploysrewrit",
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -67,20 +179,6 @@
       "badge": "Breaking"
     },
     {
-      "id": "the-hacker-news-1798177588000-googleuncoverslinuxb",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in...",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "category": "threat-intel",
-      "categoryLabel": "Threat Intel",
-      "pubDate": "2026-12-25T05:46:28.000Z",
-      "timestamp": 1798177588000,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "badge": "Malware"
-    },
-    {
       "id": "incibe-1798171201000-725966",
       "title": "Boletín de vulnerabilidades",
       "summary": "Boletín de vulnerabilidades Vulnerabilidades con productos recientemente documentados: No hay vulnerabilidades nuevas para los productos a los que está suscrito. Otras vulnerabilidades de los productos a los que usted...",
@@ -109,20 +207,6 @@
       "badge": "CVE / Patch"
     },
     {
-      "id": "the-hacker-news-1798128150000-papercutwarnsofaigen",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence...",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "category": "vulnerability",
-      "categoryLabel": "Vulnerabilidades",
-      "pubDate": "2026-12-24T16:02:30.000Z",
-      "timestamp": 1798128150000,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "badge": "CVE / Patch"
-    },
-    {
       "id": "cisco-blogs-1798128008000-12daysoflearning2026",
       "title": "Day 4: Configure Your First ACL: A Hands-On Start to Network Security",
       "summary": "Learn how access control lists filter network traffic, explore standard and extended ACLs, and configure your first ACL with a hands-on CCNA tutorial. ⁠",
@@ -135,62 +219,6 @@
       "timestamp": 1798128008000,
       "author": "Patrick Gargano",
       "badge": "Networking"
-    },
-    {
-      "id": "the-hacker-news-1798121377000-hackersplantcardskim",
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in...",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "category": "threat-intel",
-      "categoryLabel": "Threat Intel",
-      "pubDate": "2026-12-24T14:09:37.000Z",
-      "timestamp": 1798121377000,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "badge": "Malware"
-    },
-    {
-      "id": "the-hacker-news-1798121180000-threatsdaysignaltipl",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office...",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "category": "threat-intel",
-      "categoryLabel": "Threat Intel",
-      "pubDate": "2026-12-24T14:06:20.000Z",
-      "timestamp": 1798121180000,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "badge": "Malware"
-    },
-    {
-      "id": "the-hacker-news-1798104259000-researchersuncover40",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog,...",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "category": "threat-intel",
-      "categoryLabel": "Threat Intel",
-      "pubDate": "2026-12-24T09:24:19.000Z",
-      "timestamp": 1798104259000,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "badge": "Malware"
-    },
-    {
-      "id": "the-hacker-news-1798104256000-attackersexploit3cri",
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below -...",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com",
-      "category": "vulnerability",
-      "categoryLabel": "Vulnerabilidades",
-      "pubDate": "2026-12-24T09:24:16.000Z",
-      "timestamp": 1798104256000,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "badge": "CVE / Patch"
     },
     {
       "id": "incibe-1798080001000-725589",
@@ -317,34 +345,6 @@
       "timestamp": 1798024240000,
       "author": "INCIBE",
       "badge": "Oficial"
-    },
-    {
-      "id": "incibe-1797991201000-724793",
-      "title": "Boletín de vulnerabilidades",
-      "summary": "Boletín de vulnerabilidades Vulnerabilidades con productos recientemente documentados: No hay vulnerabilidades nuevas para los productos a los que está suscrito. Otras vulnerabilidades de los productos a los que usted...",
-      "url": "https://www.incibe.es/node/724793",
-      "source": "INCIBE",
-      "sourceUrl": "https://www.incibe.es",
-      "category": "vulnerability",
-      "categoryLabel": "Vulnerabilidades",
-      "pubDate": "2026-12-23T02:00:01.000Z",
-      "timestamp": 1797991201000,
-      "author": "INCIBE",
-      "badge": "CVE / Patch"
-    },
-    {
-      "id": "cloudflare-1797972657000-autonomouswaf",
-      "title": "Introducing Autonomous WAF: The attack is in the pattern",
-      "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them....",
-      "url": "https://blog.cloudflare.com/autonomous-waf/",
-      "source": "Cloudflare",
-      "sourceUrl": "https://blog.cloudflare.com",
-      "category": "networking",
-      "categoryLabel": "Redes & Cloud",
-      "pubDate": "2026-12-22T20:50:57.000Z",
-      "timestamp": 1797972657000,
-      "author": "Juan Miguel Cejuela (Juanmi)",
-      "badge": "Infraestructura"
     }
   ]
 }
